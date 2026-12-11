@@ -35,7 +35,6 @@ body {
     );
   background-attachment: fixed;
 }
-
 .sezione {
   max-width: 800px;
   margin: 30px auto;
@@ -48,7 +47,6 @@ body {
   box-shadow: 0 0 0 12px #17100a, 0 0 30px rgba(0,0,0,0.8);
   border-radius: 6px;
 }
-
 .sezione h2 {
   font-family: 'Pirata One', cursive;
   font-size: 38px;
@@ -61,7 +59,6 @@ body {
   color: #3a1a05;
   text-transform: none;
 }
-
 .sezione img {
   width: 100%;
   max-width: 520px;
@@ -70,12 +67,10 @@ body {
   border: 3px solid #5a3a1a;
   border-radius: 4px;
 }
-
 .sezione p {
   font-size: 19px;
   letter-spacing: 0.2px;
 }
-
 .insegna {
   font-family: 'Pirata One', cursive;
   text-align: center;
@@ -83,26 +78,22 @@ body {
   margin: 10px 0 2px 0;
   color: #3a1a05;
 }
-
 .sottotitolo {
   text-align: center;
   font-style: italic;
   font-size: 20px;
   margin: 0 0 15px 0;
 }
-
 .foto-piccola {
   max-width: 300px !important;
   margin: 15px auto !important;
 }
-
 .titolo-box {
   text-align: center;
   margin: 0 0 15px 0;
   padding-bottom: 12px;
   border-bottom: 2px solid #8b5a2b;
 }
-
 .titolo-grande {
   font-family: 'Pirata One', cursive;
   font-size: 84px;
@@ -113,7 +104,6 @@ body {
   letter-spacing: 0;
   color: #3a1a05;
 }
-
 .titolo-piccolo {
   font-family: 'Pirata One', cursive;
   font-size: 24px;
@@ -125,25 +115,21 @@ body {
   letter-spacing: 1px;
   color: #3a1a05;
 }
-
 .titolo-mercanzia {
   text-align: center;
   font-style: italic;
   font-size: 19px;
   margin: 0 0 10px 0;
 }
-
 .tasto-solo-immagine {
   cursor: pointer;
   list-style: none;
   text-align: center;
   display: block;
 }
-
 .tasto-solo-immagine::-webkit-details-marker {
   display: none;
 }
-
 .tasto-solo-immagine img {
   width: 100%;
   max-width: 520px;
@@ -152,8 +138,192 @@ body {
   border: 3px solid #5a3a1a;
   border-radius: 4px;
 }
-
 .sotto-tendina {
   margin: 12px 0;
   border: 2px solid #8b5a2b;
-  border
+  border-radius: 6px;
+  background: #fff8e6;
+}
+.sotto-tendina summary {
+  font-family: 'Pirata One', cursive;
+  font-size: 28px;
+  cursor: pointer;
+  list-style: none;
+  padding: 10px 15px;
+  color: #3a1a05;
+}
+.sotto-tendina summary::-webkit-details-marker {
+  display: none;
+}
+.lista-mercanzia {
+  font-size: 19px;
+  line-height: 1.8;
+  padding: 0 20px 10px 35px;
+}
+</style>
+</head>
+
+  <!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>La Sentina di Jorge l'Onesto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 19px;
+  line-height: 1.6;
+  color: #f2e6cf;
+  background-color: #17100a;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      #241709 0px,
+      #241709 110px,
+      #0d0803 110px,
+      #0d0803 114px,
+      #1c1106 114px,
+      #1c1106 224px,
+      #0d0803 224px,
+      #0d0803 228px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0,0,0,0.35) 0px,
+      rgba(0,0,0,0) 2px,
+      rgba(0,0,0,0) 60px
+    );
+  background-attachment: fixed;
+}
+.sezione {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 28px;
+  background-color: #f5e6c8;
+  color: #2b1a0e;
+  border: 5px solid #8b5a2b;
+  outline: 3px dashed #c9a86a;
+  outline-offset: 7px;
+  box-shadow: 0 0 0 12px #17100a, 0 0 30px rgba(0,0,0,0.8);
+  border-radius: 6px;
+}
+.sezione h2 {
+  font-family: 'Pirata One', cursive;
+  font-size: 38px;
+  font-weight: normal;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #8b5a2b;
+  color: #3a1a05;
+  text-transform: none;
+}
+.sezione img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: 15px auto;
+  border: 3px solid #5a3a1a;
+  border-radius: 4px;
+}
+.sezione p {
+  font-size: 19px;
+  letter-spacing: 0.2px;
+}
+.insegna {
+  font-family: 'Pirata One', cursive;
+  text-align: center;
+  font-size: 42px;
+  margin: 10px 0 2px 0;
+  color: #3a1a05;
+}
+.sottotitolo {
+  text-align: center;
+  font-style: italic;
+  font-size: 20px;
+  margin: 0 0 15px 0;
+}
+.foto-piccola {
+  max-width: 300px !important;
+  margin: 15px auto !important;
+}
+.titolo-box {
+  text-align: center;
+  margin: 0 0 15px 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #8b5a2b;
+}
+.titolo-grande {
+  font-family: 'Pirata One', cursive;
+  font-size: 84px;
+  font-weight: 900;
+  line-height: 0.95;
+  display: block;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #3a1a05;
+}
+.titolo-piccolo {
+  font-family: 'Pirata One', cursive;
+  font-size: 24px;
+  font-weight: normal;
+  line-height: 1.2;
+  display: block;
+  margin-top: 6px;
+  text-transform: none;
+  letter-spacing: 1px;
+  color: #3a1a05;
+}
+.titolo-mercanzia {
+  text-align: center;
+  font-style: italic;
+  font-size: 19px;
+  margin: 0 0 10px 0;
+}
+.tasto-solo-immagine {
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+  display: block;
+}
+.tasto-solo-immagine::-webkit-details-marker {
+  display: none;
+}
+.tasto-solo-immagine img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: 0 auto;
+  border: 3px solid #5a3a1a;
+  border-radius: 4px;
+}
+.sotto-tendina {
+  margin: 12px 0;
+  border: 2px solid #8b5a2b;
+  border-radius: 6px;
+  background: #fff8e6;
+}
+.sotto-tendina summary {
+  font-family: 'Pirata One', cursive;
+  font-size: 28px;
+  cursor: pointer;
+  list-style: none;
+  padding: 10px 15px;
+  color: #3a1a05;
+}
+.sotto-tendina summary::-webkit-details-marker {
+  display: none;
+}
+.lista-mercanzia {
+  font-size: 19px;
+  line-height: 1.8;
+  padding: 0 20px 10px 35px;
+}
+</style>
+</head>
