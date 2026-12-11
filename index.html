@@ -125,41 +125,33 @@ body {
   letter-spacing: 1px;
   color: #3a1a05;
 }
-  .tendina summary {
+.tasto-immagine {
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+  display: block;
+}
+
+.tasto-immagine::-webkit-details-marker {
+  display: none;
+}
+
+.tasto-immagine img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: 0 auto 10px auto;
+  border: 3px solid #5a3a1a;
+  border-radius: 4px;
+}
+
+.tasto-immagine span {
   font-family: 'Pirata One', cursive;
   font-size: 38px;
-  text-align: center;
-  cursor: pointer;
-  list-style: none;
-  padding: 10px;
   color: #3a1a05;
   border-bottom: 2px solid #8b5a2b;
+  padding-bottom: 5px;
 }
-.tendina summary::-webkit-details-marker {
-  display: none;
-}
-.sotto-tendina {
-  margin: 12px 0;
-  border: 2px solid #8b5a2b;
-  border-radius: 6px;
-  background: #fff8e6;
-}
-.sotto-tendina summary {
-  font-family: 'Pirata One', cursive;
-  font-size: 28px;
-  text-align: left;
-  cursor: pointer;
-  list-style: none;
-  padding: 10px 15px;
-  color: #3a1a05;
-}
-.sotto-tendina summary::-webkit-details-marker {
-  display: none;
-}
-.lista-mercanzia {
-  font-size: 19px;
-  line-height: 1.8;
-  padding: 0 20px 10px 35px;
 }
 </style>
 </head>
@@ -192,15 +184,17 @@ body {
 
 <div class="sezione">
   <details class="tendina">
-    <summary>Mercanzia in Esposizione ▼</summary>
-    <img src="https://i.postimg.cc/qRsV94DB/espos.webp" alt="Mercanzia in Esposizione.">
+    <summary class="tasto-immagine">
+      <img src="https://i.postimg.cc/qRsV94DB/espos.webp" alt="Mercanzia in Esposizione.">
+      <span>Mercanzia in Esposizione ▼</span>
+    </summary>
+
     <p>La mercanzia al momento disponibile presso La Sentina.</p>
 
     <details class="sotto-tendina">
       <summary>Abiti ▼</summary>
       <ul class="lista-mercanzia">
         <li><strong>Abito donna della Radice Profonda</strong></li>
-        <li>Altro abito - da aggiungere</li>
       </ul>
     </details>
 
@@ -208,7 +202,6 @@ body {
       <summary>Armature ▼</summary>
       <ul class="lista-mercanzia">
         <li>Armatura 1 - da aggiungere</li>
-        <li>Armatura 2 - da aggiungere</li>
       </ul>
     </details>
 
@@ -216,7 +209,6 @@ body {
       <summary>Armi ▼</summary>
       <ul class="lista-mercanzia">
         <li>Arma 1 - da aggiungere</li>
-        <li>Arma 2 - da aggiungere</li>
       </ul>
     </details>
 
@@ -224,7 +216,6 @@ body {
       <summary>Oggetti Vari ▼</summary>
       <ul class="lista-mercanzia">
         <li>Oggetto 1 - da aggiungere</li>
-        <li>Oggetto 2 - da aggiungere</li>
       </ul>
     </details>
 
