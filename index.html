@@ -140,6 +140,34 @@ body {
   width: 100%;
   max-width: 520px;
   display: block;
+  margin: 0 auto;
+  border: 3px solid #5a3a1a;
+  border-radius: 4px;
+}
+
+.freccina {
+  font-size: 28px;
+  color: #3a1a05;
+  display: block;
+  margin: 8px 0 4px 0;
+}
+
+.testo-tasto {
+  font-family: 'IM Fell English', Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  color: #2b1a0e;
+  display: block;
+}
+
+.tasto-immagine::-webkit-details-marker {
+  display: none;
+}
+
+.tasto-immagine img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
   margin: 0 auto 10px auto;
   border: 3px solid #5a3a1a;
   border-radius: 4px;
@@ -186,10 +214,10 @@ body {
   <details class="tendina">
     <summary class="tasto-immagine">
       <img src="https://i.postimg.cc/qRsV94DB/espos.webp" alt="Mercanzia in Esposizione.">
-      <span>Mercanzia in Esposizione ▼</span>
+       <span class="freccina">▼</span>
+      <span>La mercanzia al momento disponibile presso La Sentina.</span>
     </summary>
 
-    <p>La mercanzia al momento disponibile presso La Sentina.</p>
 
     <details class="sotto-tendina">
       <summary>Abiti ▼</summary>
