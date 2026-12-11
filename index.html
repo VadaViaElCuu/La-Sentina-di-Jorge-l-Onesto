@@ -232,6 +232,33 @@ body {
 .sotto-tendina li {
   margin-bottom: 4px;
 }
+  /* Lista mercanzia fuori catalogo */
+.lista-fuori-catalogo {
+  font-size: 19px;
+  line-height: 1.8;
+  padding: 0 20px 10px 35px;
+}
+
+.lista-fuori-catalogo li {
+  margin-bottom: 4px;
+  color: #2b1a0e;
+}
+
+/* Pulsante con la sola immagine */
+.tasto-solo-immagine {
+  cursor: pointer;
+  list-style: none;
+}
+
+.tasto-solo-immagine::-webkit-details-marker {
+  display: none;
+}
+
+.tasto-solo-immagine img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 
 </style>
 </head>
@@ -432,6 +459,58 @@ La giacca, confezionata in pesante panno di lana tinto in un intenso rosso-bruno
     <details class="sotto-tendina">
       <summary>Oggetti Vari ▼</summary>
       <ul class="lista-mercanzia">
+        <li>Oggetto 1 - da aggiungere</li>
+      </ul>
+    </details>
+
+  </details>
+
+</div>
+  <!-- MERCANZIA FUORI CATALOGO -->
+
+<div class="sezione">
+
+  <p class="titolo-mercanzia">La mercanzia al momento fuori catalogo.</p>
+
+  <details class="tendina">
+
+    <summary class="tasto-solo-immagine">
+      <img src="https://i.postimg.cc/d1LZSht6/fuori.webp" alt="Mercanzia Fuori Catalogo.">
+    </summary>
+
+    <!-- ABITI -->
+
+    <details class="sotto-tendina">
+      <summary>Abiti ▼</summary>
+
+      <ul class="lista-fuori-catalogo">
+         <li>Abito 1 - da aggiungere</li>
+      </ul>
+    </details>
+
+    <!-- ARMATURE -->
+
+    <details class="sotto-tendina">
+      <summary>Armature ▼</summary>
+      <ul class="lista-fuori-catalogo">
+        <li>Armatura 1 - da aggiungere</li>
+      </ul>
+    </details>
+
+    <!-- ARMI -->
+
+    <details class="sotto-tendina">
+      <summary>Armi ▼</summary>
+      <ul class="lista-fuori-catalogo">
+        <li>Arma 1 - da aggiungere</li>
+      </ul>
+    </details>
+
+    <!-- OGGETTI VARI -->
+
+    <details class="sotto-tendina">
+      <summary>Oggetti Vari ▼</summary>
+      <ul class="lista-fuori-catalogo">
         <li>Oggetto 1 - da aggiungere</li>
       </ul>
     </details>
