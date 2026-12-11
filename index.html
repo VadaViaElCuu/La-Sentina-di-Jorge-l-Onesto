@@ -125,18 +125,25 @@ body {
   letter-spacing: 1px;
   color: #3a1a05;
 }
-.tasto-immagine {
+.titolo-mercanzia {
+  text-align: center;
+  font-style: italic;
+  font-size: 19px;
+  margin: 0 0 10px 0;
+}
+
+.tasto-solo-immagine {
   cursor: pointer;
   list-style: none;
   text-align: center;
   display: block;
 }
 
-.tasto-immagine::-webkit-details-marker {
+.tasto-solo-immagine::-webkit-details-marker {
   display: none;
 }
 
-.tasto-immagine img {
+.tasto-solo-immagine img {
   width: 100%;
   max-width: 520px;
   display: block;
@@ -145,40 +152,12 @@ body {
   border-radius: 4px;
 }
 
-.freccina {
-  font-size: 28px;
+.freccina-fissa {
+  text-align: center;
+  font-size: 22px;
   color: #3a1a05;
-  display: block;
-  margin: 8px 0 4px 0;
-}
-
-.testo-tasto {
-  font-family: 'IM Fell English', Georgia, serif;
-  font-size: 19px;
-  font-style: italic;
-  color: #2b1a0e;
-  display: block;
-}
-
-.tasto-immagine::-webkit-details-marker {
-  display: none;
-}
-
-.tasto-immagine img {
-  width: 100%;
-  max-width: 520px;
-  display: block;
-  margin: 0 auto 10px auto;
-  border: 3px solid #5a3a1a;
-  border-radius: 4px;
-}
-
-.tasto-immagine span {
-  font-family: 'Pirata One', cursive;
-  font-size: 38px;
-  color: #3a1a05;
-  border-bottom: 2px solid #8b5a2b;
-  padding-bottom: 5px;
+  margin: 8px 0 0 0;
+  pointer-events: none;
 }
 }
 </style>
@@ -211,13 +190,12 @@ body {
 </div>
 
 <div class="sezione">
-  <details class="tendina">
-    <summary class="tasto-immagine">
-      <img src="https://i.postimg.cc/qRsV94DB/espos.webp" alt="Mercanzia in Esposizione.">
-       <span class="freccina">▼</span>
-      <span>La mercanzia al momento disponibile presso La Sentina.</span>
-    </summary>
+  <p class="titolo-mercanzia">La mercanzia al momento disponibile presso La Sentina.</p>
 
+  <details class="tendina">
+    <summary class="tasto-solo-immagine">
+      <img src="https://i.postimg.cc/qRsV94DB/espos.webp" alt="Mercanzia in Esposizione.">
+    </summary>
 
     <details class="sotto-tendina">
       <summary>Abiti ▼</summary>
@@ -247,6 +225,10 @@ body {
       </ul>
     </details>
 
+  </details>
+
+  <p class="freccina-fissa">▼ clicca l'immagine</p>
+</div>
   </details>
 </div>
 
