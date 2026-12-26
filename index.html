@@ -156,6 +156,57 @@ body {
   border-radius: 4px;
 }
 
+  /* MISSIVA ARROTOLATA */
+
+.missiva summary {
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+.missiva summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Rotolo chiuso: niente cornice, così se è PNG trasparente resta pulito */
+.missiva summary img {
+  border: none;
+  max-width: 520px;
+  transition: transform 0.3s ease;
+}
+
+.missiva summary img:hover {
+  transform: scale(1.03);
+}
+
+/* Quando è aperta, il rotolo sparisce */
+.missiva[open] summary {
+  display: none;
+}
+
+/* Permesso aperto: effetto srotolamento */
+.missiva .permesso {
+  animation: srotola 0.9s ease;
+  transform-origin: top center;
+  cursor: pointer;
+}
+
+.missiva .permesso img {
+  border: none;
+  max-width: 620px;
+}
+
+@keyframes srotola {
+  from {
+    opacity: 0;
+    transform: scaleY(0.1);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
 /* CATEGORIE MERCANZIA */
 
 .sotto-tendina {
@@ -290,6 +341,20 @@ body {
 
   <p>Ma non mettete in dubbio la legalità di quanto trovate, perché nella Sentina questo genere di dubbi non sono ben visti, dopotutto, è Jorge il bottegaio, ed è risaputo ch'è un mercante onesto.</p>
 
+</div>
+
+  <!-- PERMESSO DI COMMERCIO -->
+
+<div class="sezione">
+  <details class="missiva">
+    <summary>
+      <img src="LINK_ROTOLO_CHIUSO" alt="Missiva ufficiale della Città di Dalen - clicca per aprire">
+    </summary>
+
+    <div class="permesso" onclick="this.closest('details').removeAttribute('open')">
+      <img src="LINK_PERMESSO_APERTO" alt="Permesso di commercio concesso a Messere Jorge">
+    </div>
+  </details>
 </div>
 
 <!-- COLLOCAZIONE SULLA MAPPA -->
